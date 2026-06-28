@@ -3,7 +3,7 @@ main = "src/index.ts"
 compatibility_date = "2026-01-01"
 
 [[d1_databases]]
-binding = "wallet_db"
+binding = "DB"
 database_name = "wallet_db"
 database_id = "713a702b-67c6-4453-8e12-c2f84602bd9d"
 migrations_dir = "migrations"
