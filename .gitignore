@@ -14,9 +14,16 @@ CLAUDE.md
 .cursor/
 .cursorrules
 .cursorignore
+.vscode/
 .aider*
 .aiderignore
 .continue/
 .windsurfrules
 .github/copilot-instructions.md
 .codeium/
+.dev.vars.example
+.env.example
+SETUP.md
+skills-lock.json
+.agents
+.vscode
